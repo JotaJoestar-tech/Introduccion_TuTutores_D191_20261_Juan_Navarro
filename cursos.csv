@@ -1,0 +1,11 @@
+codigo,nombre,docente,estudiantes,creditos
+MAT101,Algebra Basica,doc001,"['est001', 'est002']",3
+FIS102,Física General,doc002,"['est003','est004']",4
+QUI103,Química Orgánica,doc003,"['est005']",3
+BIO104,Biología Celular,doc004,"['est001','est003']",4
+HIS105,Historia Universal,doc005,"['est002','est004','est005']",2
+GEO106,Geografía Física,doc006,"['est001','est005']",3
+LEN107,Lengua Española,doc007,"['est002','est003']",3
+LIT108,Literatura Clásica,doc008,"['est004']",2
+FIL109,Filosofía Moderna,doc009,"['est001','est002','est003']",3
+ART110,Arte Contemporáneo,doc010,"['est005']",2

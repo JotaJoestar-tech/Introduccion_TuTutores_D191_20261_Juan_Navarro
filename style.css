@@ -1,0 +1,33 @@
+/* Fondo general */
+.stApp {
+    background-color: #1e1e2f; /* gris oscuro/azulado */
+    color: #f5f5f5; /* texto claro */
+}
+
+/* Títulos */
+h1, h2, h3 {
+    color: #ffcc00; /* amarillo brillante */
+}
+
+/* Botones */
+div.stButton > button:first-child {
+    background-color: #ff5733; /* naranja fuerte */
+    color: white;
+    border-radius: 8px;
+    height: 3em;
+    width: 12em;
+    font-weight: bold;
+    border: none;
+}
+div.stButton > button:hover {
+    background-color: #c70039; /* rojo oscuro */
+    color: #ffcc00; /* amarillo */
+}
+
+/* Inputs */
+input, textarea {
+    border: 2px solid #ffcc00;
+    border-radius: 5px;
+    background-color: #2e2e3e;
+    color: #f5f5f5;
+}
